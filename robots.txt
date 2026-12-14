@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://ygb-executive-profile.netlify.app/sitemap.xml
+google-site-verification=vNi52p-gm0wuB6dYHKRzmxJSeovNwenTfk7pAjngQ_s
